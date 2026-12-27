@@ -29,6 +29,7 @@
 | [3232-find-if-digit-game-can-be-won](https://github.com/sakthivel232008-pixel/LeetCode_Solutions/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/sakthivel232008-pixel/LeetCode_Solutions/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3875-construct-uniform-parity-array-i](https://github.com/sakthivel232008-pixel/LeetCode_Solutions/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/sakthivel232008-pixel/LeetCode_Solutions/tree/master/3894-traffic-signal-color) |
 | [3959-check-good-integer](https://github.com/sakthivel232008-pixel/LeetCode_Solutions/tree/master/3959-check-good-integer) |
 ## Array
 |  |
@@ -118,12 +119,14 @@
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/sakthivel232008-pixel/LeetCode_Solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2716-minimize-string-length](https://github.com/sakthivel232008-pixel/LeetCode_Solutions/tree/master/2716-minimize-string-length) |
 | [2942-find-words-containing-character](https://github.com/sakthivel232008-pixel/LeetCode_Solutions/tree/master/2942-find-words-containing-character) |
+| [3894-traffic-signal-color](https://github.com/sakthivel232008-pixel/LeetCode_Solutions/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/sakthivel232008-pixel/LeetCode_Solutions/tree/master/0412-fizz-buzz) |
 | [1688-count-of-matches-in-tournament](https://github.com/sakthivel232008-pixel/LeetCode_Solutions/tree/master/1688-count-of-matches-in-tournament) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/sakthivel232008-pixel/LeetCode_Solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [3894-traffic-signal-color](https://github.com/sakthivel232008-pixel/LeetCode_Solutions/tree/master/3894-traffic-signal-color) |
 | [3959-check-good-integer](https://github.com/sakthivel232008-pixel/LeetCode_Solutions/tree/master/3959-check-good-integer) |
 ## Hash Table
 |  |
